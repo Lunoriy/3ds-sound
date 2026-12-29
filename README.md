@@ -4,9 +4,9 @@ A music player for Linux in the look of the one on the Nintendo 3DS: choose your
 
 ![The record spinning while a song plays](images/spinning.webp)
 
-| Playing | Album | Wide |
+| Billie Jean | Levitating | Wide window |
 | --- | --- | --- |
-| ![Playing](images/playing.png) | ![An album with Japanese titles](images/album.png) | ![Wide window](images/wide.png) |
+| ![Playing](images/playing.png) | ![Levitating](images/levitating.png) | ![Wide window](images/wide.png) |
 
 - **Folders** pick one or more with **Folders…**, Ctrl+O or by dropping them onto the window. The first start opens your Music folder.
 - **Record** turns at 33⅓ rpm, needs a moment to start and stop, and moves along when you scroll. The cover of the song becomes its label.
