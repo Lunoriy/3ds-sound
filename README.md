@@ -36,7 +36,4 @@ git clone https://github.com/Lunoriy/3ds-sound.git && cd 3ds-sound
 
 Settings are in `~/.config/3ds-sound.json`.
 
-## For developers
-Tests: `bash tests/test.sh OUT_FOLDER MUSIC_FOLDER` drives the real app in an invisible window. It needs mutter, ffmpeg and the test music described at the top of `tests/test.py`.
-
 MIT, see [LICENSE](LICENSE). Not affiliated with Nintendo.
